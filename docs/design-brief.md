@@ -1,4 +1,4 @@
-# Design brief — Resonance control surface
+# Design brief: Resonance control surface
 
 ## Product
 
@@ -97,7 +97,7 @@ meter rail 300px, nav rail 64px, header 52px, status bar 28px.
 └──────────────────────────────────────────────────────────────────┘
 ```
 
-* Nav rail: six destinations — Output, Input, Presets, Devices & Apps,
+* Nav rail: six destinations, Output, Input, Presets, Devices & Apps,
   Analyzer, Settings. Icon + 10px label under it. Active item gets an amber
   2px left edge and a sunken background.
 * Signal chain: a vertical rack. Each slot is a 1U row with an engraved index
@@ -120,19 +120,19 @@ meter rail 300px, nav rail 64px, header 52px, status bar 28px.
 
 ## Screens
 
-1. **Output / Input** — the rack described above. Empty state: "No effects in
+1. **Output / Input**: the rack described above. Empty state: "No effects in
    this chain." with an "Add effect" button and a hint that presets can be
    applied.
-2. **Presets** — two columns: list (search, kind filter, source badge) and
+2. **Presets**: two columns: list (search, kind filter, source badge) and
    detail (plugins order, instance summary, missing assets, warnings). Actions:
    apply to Output/Input, export, duplicate, delete, import (file picker +
    paste JSON). Import errors show the exact validation message.
-3. **Devices & Apps** — device cards (output/input) with default badge and
+3. **Devices & Apps**: device cards (output/input) with default badge and
    state; stream table with app, direction, target, linked state, block toggle.
    Autoload rules table (device → preset).
-4. **Analyzer** — large spectrum + EQ curve, peak/LUFS history strip, band
+4. **Analyzer**: large spectrum + EQ curve, peak/LUFS history strip, band
    table for the selected EQ.
-5. **Settings & Diagnostics** — daemon info, bind address, theme, meter rate,
+5. **Settings & Diagnostics**: daemon info, bind address, theme, meter rate,
    self-test results, log level, "copy diagnostics" button.
 
 ## Motion

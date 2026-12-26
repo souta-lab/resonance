@@ -6,17 +6,17 @@ by the daemon itself. No LSP Plugins, no LV2 host, no Qt.
 
 ## ✨ Highlights
 
-- **33 effects, all native Rust** — EQ, dynamics, space/time, tone, voice/pitch,
+- **33 effects, all native Rust**: EQ, dynamics, space/time, tone, voice/pitch,
   noise/echo and metering.
-- **EasyEffects 8.3.2 preset compatibility** — modern and legacy ids, multiple
+- **EasyEffects 8.3.2 preset compatibility**: modern and legacy ids, multiple
   instances, `blocklist`, band objects, unknown keys preserved losslessly.
-- **Real-time safe graph** — atomic parameters, non-blocking graph hand-over,
+- **Real-time safe graph**: atomic parameters, non-blocking graph hand-over,
   click-free bypass and dry/wet.
-- **Browser control surface** — rack view, EQ editor, LED meters, spectrum,
+- **Browser control surface**: rack view, EQ editor, LED meters, spectrum,
   presets, devices, diagnostics, light/dark themes, mobile layout.
-- **Headless daemon + CLI** — `render` processes WAV files offline; `bench`
+- **Headless daemon + CLI**: `render` processes WAV files offline; `bench`
   reports DSP percentiles.
-- **Local-first security** — loopback bind, session token, `Origin` checks.
+- **Local-first security**: loopback bind, session token, `Origin` checks.
 
 ## 📦 What is in this release
 

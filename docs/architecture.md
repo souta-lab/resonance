@@ -20,9 +20,9 @@
 
 The control API and the audio threads share only lock-free structures:
 
-* `Arc<ParamStore>` — one atomic `f32` per parameter.
-* `Arc<MeterBank>` — atomics for peak, true peak, RMS, LUFS, DSP time, xruns.
-* `Arc<GraphSwap>` — the hand-over point for whole graphs.
+* `Arc<ParamStore>`: one atomic `f32` per parameter.
+* `Arc<MeterBank>`: atomics for peak, true peak, RMS, LUFS, DSP time, xruns.
+* `Arc<GraphSwap>`: the hand-over point for whole graphs.
 
 The audio thread never allocates, never takes a blocking lock, never logs and
 never performs IO. The only syscall it makes is `clock_gettime` for the DSP

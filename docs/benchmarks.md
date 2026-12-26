@@ -46,10 +46,10 @@ Steady-state p99 is the number that matters for xrun risk.
 
 ## What is measured
 
-* **DSP time** — wall time around `Pipeline::process`, which includes every
+* **DSP time**: wall time around `Pipeline::process`, which includes every
   effect, the meter update and the spectrum tap (every fourth block).
-* **Quantum budget** — `quantum / sample_rate`.
-* **Realtime factor** — audio seconds processed per wall second.
+* **Quantum budget**: `quantum / sample_rate`.
+* **Realtime factor**: audio seconds processed per wall second.
 
 ## What is not measured yet
 
