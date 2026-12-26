@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/assets/banner.svg" alt="Resonance — native Rust DSP for PipeWire" width="100%" />
+<img src="docs/assets/banner.svg" alt="Resonance: native Rust DSP for PipeWire" width="100%" />
 
 <br />
 <br />
@@ -68,8 +68,8 @@
 
 EasyEffects is excellent, but it is a Qt application built around LSP Plugins.
 Resonance takes a different route: a small Rust daemon owns the audio graph, the
-DSP is native Rust, and the UI is a static web app you can open from any browser
-— or never open at all.
+DSP is native Rust, and the UI is a static web app you can open from any browser,
+or never open at all.
 
 <table>
 <tr>
@@ -404,18 +404,18 @@ delta IR).
 
 ## 🗺️ Roadmap
 
-- [x] **M1** — PipeWire in/out, Rust graph, EQ + limiter, minimal UI
-- [x] **M2** — EasyEffects JSON import/export, assets, residual preservation
-- [x] **M3** — EQ, dynamics, filter, stereo, delay, crossfeed, crusher
-- [x] **M4** — Convolver, reverb, pitch, autotune, harmonizer, NR, AEC
-- [ ] **M5** — Native `pw_filter` backend, stream blocklist, shared audio, mic monitoring
-- [ ] **M6** — Acoustic comparison vs EasyEffects, packaging, migration tests
+- [x] **M1**: PipeWire in/out, Rust graph, EQ + limiter, minimal UI
+- [x] **M2**: EasyEffects JSON import/export, assets, residual preservation
+- [x] **M3**: EQ, dynamics, filter, stereo, delay, crossfeed, crusher
+- [x] **M4**: Convolver, reverb, pitch, autotune, harmonizer, NR, AEC
+- [ ] **M5**: Native `pw_filter` backend, stream blocklist, shared audio, mic monitoring
+- [ ] **M6**: Acoustic comparison vs EasyEffects, packaging, migration tests
 
 See [docs/roadmap.md](docs/roadmap.md) for the concrete gap list.
 
 ## 🤝 Contributing
 
-Contributions are welcome — especially DSP correctness tests, EasyEffects
+Contributions are welcome, especially DSP correctness tests, EasyEffects
 preset fixtures, and packaging.
 
 ```bash
@@ -448,15 +448,15 @@ See [LICENSE](LICENSE).
 
 ## 🙏 Acknowledgements
 
-- [EasyEffects](https://github.com/wwmm/easyeffects) — the preset format and the
+- [EasyEffects](https://github.com/wwmm/easyeffects): the preset format and the
   compatibility baseline
-- [PipeWire](https://pipewire.org) — the audio graph
-- [rustfft](https://github.com/ejmahler/RustFFT) — FFTs for convolution and
+- [PipeWire](https://pipewire.org): the audio graph
+- [rustfft](https://github.com/ejmahler/RustFFT): FFTs for convolution and
   spectral processing
-- [axum](https://github.com/tokio-rs/axum) and [tokio](https://tokio.rs) — the
+- [axum](https://github.com/tokio-rs/axum) and [tokio](https://tokio.rs): the
   control API
-- [Svelte](https://svelte.dev) and [Vite](https://vite.dev) — the control surface
-- [IBM Plex](https://www.ibm.com/plex/) — the typefaces
+- [Svelte](https://svelte.dev) and [Vite](https://vite.dev): the control surface
+- [IBM Plex](https://www.ibm.com/plex/): the typefaces
 
 <div align="center">
 <br />
